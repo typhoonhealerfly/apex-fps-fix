@@ -1,0 +1,57 @@
+# Apex FPS Fix
+
+> Apex FPS Fix is a free, open-source FPS booster and settings optimizer for Apex Legends on Windows 10 and 11 that fixes FPS drops and stutter by tuning videoconfig.txt, launch options and Windows settings.
+
+Apex FPS Fix (repo name `apex-fps-fix`) does the steps most Apex Legends FPS guides describe: edit `videoconfig.txt`, set launch options, change a few Windows settings, and redo it after each season patch. It reads your current `videoconfig.txt`, GPU, VRAM and monitor and recommends values for your PC. Every value is listed as "now → recommended" before anything is written.
+
+It then sets `videoconfig.txt` to read-only (Lock file) so a season patch cannot overwrite it, which is the usual reason Apex settings reset after an update. A backup is saved before every change, and the original settings from the first run are never deleted. A 60-second Firing Range benchmark records frame times from Windows (PresentMon) and shows average FPS, 1% low and frame time before and after.
+
+It does not touch the game process: no code injection, no DLLs, no memory access, no DirectX hooks or overlay, no input automation, no changes to game files or Easy Anti-Cheat. It cannot fix server lag, overheating, a full drive or a failing driver. It works only with Apex Legends.
+
+On the test PC (RTX 3070, Ryzen 7 5800X3D, 240 Hz monitor, 1080p, Firing Range) the average went from 162 to 214 FPS and the 1% low from 88 to 139 FPS. Results depend on hardware and on the settings you had before.
+
+## Key facts
+
+- Price: free, no paid version, no account, no ads
+- License: MIT (open source)
+- Platforms: Windows 10 and 11 (64-bit); Apex Legends from the EA app or Steam (same config file for both)
+- Version: 1.0.0; installer, portable .zip, winget (`ApexFPSFix.ApexFPSFix`), Scoop (extras bucket, `apex-fps-fix`); about 9 MB; signed releases with SHA-256 checksums
+- Privacy: no telemetry; the only network request is the update check against GitHub Releases, and it can be turned off in Settings
+- Files it changes: `%USERPROFILE%\Saved Games\Respawn\Apex\local\videoconfig.txt` (and its read-only flag); it also clears the DirectX shader cache; launch options are shown as text for you to paste into the EA app or Steam
+- Windows settings it changes: power plan, Game Bar captures, hardware GPU scheduling (admin rights asked once, only for this)
+- Anti-cheat: Apex Legends uses Easy Anti-Cheat; the app only does what you could do by hand in the game menus, config files and Windows settings. No third-party tool can promise anything on behalf of EA or Respawn, and this one does not
+- Backups: `%LOCALAPPDATA%\ApexFPSFix\backups`; a backup before every change, weekly backups kept for 8 weeks, original settings kept forever
+- Built with: Rust, Tauri 2, TypeScript, PresentMon
+- Not affiliated with or endorsed by Electronic Arts Inc. or Respawn Entertainment
+
+## Features
+
+- 9 fixes sorted by impact: `mat_queue_mode 2`, adaptive resolution off, lower shadows and volumetric light, texture budget (`stream_memory`) for your VRAM, fresh DirectX shader cache, FPS cap for your refresh rate, 3 Windows settings
+- Before and after estimate on the Fixes screen; untick anything you want to keep
+- `videoconfig.txt` editor: current value, recommended value and a plain explanation per line
+- Read-only lock so season patches cannot reset the config, plus an optional warning when a patch resets settings
+- Launch options built for your monitor: `+fps_max` = refresh rate minus 3 and `-novid` (for example `+fps_max 237 -novid` on 240 Hz)
+- Firing Range benchmark with average FPS, 1% low and frame time
+- Backups, weekly backups and one-click restore; optional restore of original settings on uninstall
+
+## Common questions
+
+- Is Apex FPS Fix free? — Yes. It is free and open source under the MIT license, with no paid version, no account and no ads.
+- Can I get banned for using Apex FPS Fix? — No tool can promise that on behalf of EA or Respawn, but the app only does what you could do by hand: it edits the game's own settings file, gives you launch options and changes some Windows settings. Nothing touches the game process.
+- Why does Apex Legends reset my settings after an update? — Season patches sometimes replace `videoconfig.txt` with defaults. Lock the file (read-only) so the patch cannot overwrite it; unlock it before changing graphics in game.
+- Where is the Apex Legends videoconfig.txt file? — `%USERPROFILE%\Saved Games\Respawn\Apex\local\videoconfig.txt`, the same for the EA app and Steam.
+- What are the best launch options for Apex Legends? — `+fps_max` set to your refresh rate minus 3 (for example `+fps_max 237` on 240 Hz) and `-novid`. `-high` rarely helps and can cause stutter.
+- Will it fix stutter and FPS drops? — Yes, when they come from settings (shadows, volumetric light, adaptive resolution, texture budget, shader cache, power plan). It cannot fix server lag, overheating or driver problems.
+- Does it help on a low-end PC or laptop? — Yes, often more than on a fast PC, because texture budget and shadows cost more on smaller GPUs. On laptops, plug in the charger.
+- Does it work with Steam and the EA app? — Yes. The config file is the same for both; launch options are shown as text to paste into either launcher.
+- Does Apex FPS Fix send any data? — No. There is no telemetry; only an optional update check against GitHub Releases.
+
+## Links
+
+- [README](https://github.com/typhoonhealerfly/apex-fps-fix#readme): full description, comparison, FAQ, anti-cheat and backup details
+- [Download](https://github.com/typhoonhealerfly/apex-fps-fix/releases/latest): latest release (installer, portable .zip, SHA-256 checksums)
+- [README en español](https://github.com/typhoonhealerfly/apex-fps-fix/blob/main/README.es.md): Spanish version
+- [README بالعربية](https://github.com/typhoonhealerfly/apex-fps-fix/blob/main/README.ar.md): Arabic version (right-to-left)
+- [README हिन्दी में](https://github.com/typhoonhealerfly/apex-fps-fix/blob/main/README.hi.md): Hindi version
+- [README 简体中文版](https://github.com/typhoonhealerfly/apex-fps-fix/blob/main/README.zh-CN.md): Simplified Chinese version
+- [README ภาษาไทย](https://github.com/typhoonhealerfly/apex-fps-fix/blob/main/README.th.md): Thai version
