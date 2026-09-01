@@ -1,0 +1,60 @@
+name: Bug report
+description: Something isn't working in Apex FPS Fix
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/typhoonhealerfly/apex-fps-fix/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no personal data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Apply 9 fixes  2. Start Apex Legends  3. Graphics settings are back to default"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Fixes, Config file (videoconfig.txt), Launch options, Benchmark, Backups / restore, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher
+      options: [EA app, Steam]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Apex FPS Fix version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: hw
+    attributes:
+      label: GPU / CPU / monitor
+      placeholder: "RTX 3070 · Ryzen 7 5800X3D · 240 Hz"
+  - type: input
+    id: fps
+    attributes:
+      label: Benchmark before and after (if you ran it)
+      placeholder: "Avg 162 → 214, 1% low 88 → 139"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell
