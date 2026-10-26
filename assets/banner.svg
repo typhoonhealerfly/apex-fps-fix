@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Apex FPS Fix — free FPS boost and settings optimizer for Apex Legends</title>
+  <desc id="d">Apex FPS Fix applies 9 fixes to Apex Legends settings, videoconfig.txt and launch options. Example: average FPS 162 to 214, 1% low 88 to 139 on an RTX 3070.</desc>
+  <style>
+    .grow{transform-box:fill-box;transform-origin:left center;animation:g 8s ease-in-out infinite}
+    @keyframes g{0%,6%{transform:scaleX(var(--s))}22%,86%{transform:scaleX(1)}100%{transform:scaleX(var(--s))}}
+  </style>
+  <rect width="1280" height="400" fill="#101010"/>
+  <rect x=".5" y=".5" width="1279" height="399" fill="none" stroke="#262626"/>
+  <g transform="translate(64 150)">
+    <rect x="2" y="2" width="36" height="36" rx="8" fill="none" stroke="#ff6b81" stroke-width="3.5"/>
+    <rect x="14.5" y="14.5" width="11" height="11" rx="2" fill="#ff6b81"/>
+  </g>
+  <text x="122" y="185" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="600" fill="#f0f0f0" letter-spacing="-1">Apex FPS Fix</text>
+  <text x="64" y="246" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" fill="#a3a3a3">Free FPS boost and settings optimizer</text>
+  <text x="64" y="278" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" fill="#a3a3a3">for Apex Legends.</text>
+  <rect x="700.5" y="64.5" width="516" height="272" rx="12" fill="#171717" stroke="#262626"/>
+  <text x="728" y="122" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" fill="#f0f0f0" letter-spacing="-.5">9 fixes can add <tspan fill="#ff6b81">+52 FPS</tspan></text>
+  <text x="728" y="150" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#a3a3a3">Measured in the Firing Range, RTX 3070 and Ryzen 7 5800X3D</text>
+  <text x="728" y="201" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#a3a3a3">Average</text>
+  <rect x="812" y="191" width="290" height="10" rx="5" fill="#202020"/>
+  <rect x="812" y="191" width="195.8" height="10" rx="5" fill="#4a4a4a"/>
+  <text x="1188" y="201" text-anchor="end" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#f0f0f0">162<tspan font-weight="400" fill="#666666" dx="5">now</tspan></text>
+  <rect x="812" y="219" width="290" height="10" rx="5" fill="#202020"/>
+  <rect class="grow" style="--s:0.757" x="812" y="219" width="258.6" height="10" rx="5" fill="#ff6b81"/>
+  <text x="1188" y="229" text-anchor="end" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#f0f0f0">214<tspan font-weight="400" fill="#666666" dx="5">fixed</tspan></text>
+  <text x="728" y="271" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#a3a3a3">1% low</text>
+  <rect x="812" y="261" width="290" height="10" rx="5" fill="#202020"/>
+  <rect x="812" y="261" width="106.3" height="10" rx="5" fill="#4a4a4a"/>
+  <text x="1188" y="271" text-anchor="end" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#f0f0f0">88<tspan font-weight="400" fill="#666666" dx="5">now</tspan></text>
+  <rect x="812" y="289" width="290" height="10" rx="5" fill="#202020"/>
+  <rect class="grow" style="--s:0.633" x="812" y="289" width="168.0" height="10" rx="5" fill="#ff6b81"/>
+  <text x="1188" y="299" text-anchor="end" font-family="Sora,Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#f0f0f0">139<tspan font-weight="400" fill="#666666" dx="5">fixed</tspan></text>
+</svg>
