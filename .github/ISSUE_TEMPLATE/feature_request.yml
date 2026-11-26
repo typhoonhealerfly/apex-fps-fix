@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a fix, setting or improvement for Apex FPS Fix
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "After every season patch I have to…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: If it is a new fix, say which setting, config value or Windows option it changes and how to undo it.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea only changes settings, config files, launch options or Windows options (no injection, no memory access, no game file changes)
+          required: true

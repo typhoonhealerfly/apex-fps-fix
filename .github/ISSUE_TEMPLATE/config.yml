@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+    about: Quickest way to get help with settings, launch options and benchmarks.
+  - name: Ideas and votes
+    url: https://github.com/typhoonhealerfly/apex-fps-fix/discussions/categories/ideas
+    about: Suggest and upvote ideas from the community.
+  - name: Security vulnerability
+    url: https://github.com/typhoonhealerfly/apex-fps-fix/security/advisories/new
+    about: Please report security issues privately.
