@@ -311,7 +311,6 @@ Apex Legends ใช้ Easy Anti-Cheat เป็นระบบกันโก�
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-262626?style=flat-square&labelColor=171717" alt="PresentMon">
 </p>
 
-ไฟล์ต้นฉบับของ UI อยู่ใน [`design/`](design/DESIGN.md) ภาพหน้าจอและ GIF ทุกภาพใน README นี้เรนเดอร์มาจากไฟล์ชุดนี้
 
 <a id="contributing"></a>
 ## ร่วมพัฒนา

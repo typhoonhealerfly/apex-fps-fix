@@ -311,7 +311,6 @@ Apex 英雄使用 Easy Anti-Cheat。Apex FPS Fix 只做你在游戏菜单、配�
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-262626?style=flat-square&labelColor=171717" alt="PresentMon">
 </p>
 
-界面源码位于 [`design/`](design/DESIGN.md)。本 README 中的所有截图和 GIF 都是由它渲染生成的。
 
 <a id="contributing"></a>
 ## 参与贡献

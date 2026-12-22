@@ -298,7 +298,6 @@ Las ideas y los votos van en [Discussions](https://github.com/typhoonhealerfly/a
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-262626?style=flat-square&labelColor=171717" alt="PresentMon">
 </p>
 
-El código fuente de la interfaz está en [`design/`](design/DESIGN.md). Todas las capturas y GIF de este README se generan a partir de él.
 
 ## Cómo contribuir
 

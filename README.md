@@ -298,7 +298,6 @@ Ideas and votes go in [Discussions](https://github.com/typhoonhealerfly/apex-fps
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-262626?style=flat-square&labelColor=171717" alt="PresentMon">
 </p>
 
-The UI source lives in [`design/`](design/DESIGN.md). Every screenshot and GIF in this README is rendered from it.
 
 ## Contributing
 

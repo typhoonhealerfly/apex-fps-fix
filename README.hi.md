@@ -311,7 +311,6 @@ Ideas और votes [Discussions](https://github.com/typhoonhealerfly/apex-fps-fi
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-262626?style=flat-square&labelColor=171717" alt="PresentMon">
 </p>
 
-UI का source [`design/`](design/DESIGN.md) में है। इस README का हर screenshot और GIF उसी से render किया गया है।
 
 <a id="contributing"></a>
 ## Contribute कैसे करें

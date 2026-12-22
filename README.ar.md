@@ -314,7 +314,6 @@
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-262626?style=flat-square&labelColor=171717" alt="PresentMon">
 </p>
 
-توجد شيفرة واجهة المستخدم المصدرية في [`design/`](design/DESIGN.md). وكل لقطة شاشة وصورة GIF في ملف README هذا مُولَّدة منها.
 
 <a id="contributing"></a>
 ## المساهمة
