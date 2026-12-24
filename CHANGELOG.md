@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Write Steam launch options directly while Steam is closed
 - Spanish, Portuguese and German translations
 
+## 1.0.7 — 24 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Best Apex settings per GPU class
+- Stutter fix for fights and landing
+
 ## [1.0.6] — 2026-11-26
 
 First public release.
