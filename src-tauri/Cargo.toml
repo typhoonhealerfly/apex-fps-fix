@@ -1,6 +1,6 @@
 [package]
 name = "apex_fps_fix"
-version = "1.0.7"
+version = "1.0.8"
 description = "Apex FPS Fix"
 authors = ["typhoonhealerfly"]
 license = "MIT"
